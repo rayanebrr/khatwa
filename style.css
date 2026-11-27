@@ -15,4 +15,3 @@ p, li { color: var(--texte); }
 [dir="rtl"] { font-family: "SF Arabic Rounded", "SF Arabic", "Geeza Pro", system-ui, sans-serif; }
 hr { border: 0; border-top: 1px solid rgba(127,127,127,.25); margin: 36px 0; }
 footer { color: var(--doux); font-size: 14px; margin-top: 40px; }
-@media (prefers-color-scheme: dark) { header img.logo { filter: invert(1) hue-rotate(180deg); } }
