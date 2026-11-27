@@ -1,0 +1,18 @@
+:root { --jaune: #FFC20E; --encre: #15171C; --fond: #F4F4F6; --carte: #FFFFFF; --texte: #15171C; --doux: #5B6070; }
+@media (prefers-color-scheme: dark) { :root { --fond: #0E0F12; --carte: #1C1E24; --texte: #F2F2F4; --doux: #A5A9B4; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.55 ui-rounded, -apple-system, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 18px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+header img { height: 44px; }
+nav a { color: var(--doux); text-decoration: none; margin-inline-start: 14px; font-weight: 600; }
+h1 { font-size: 30px; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 30px 0 8px; }
+p, li { color: var(--texte); }
+.doux { color: var(--doux); }
+.carte { background: var(--carte); border-radius: 18px; padding: 18px 20px; margin: 14px 0; }
+.bouton { display: inline-block; background: var(--jaune); color: var(--encre); font-weight: 700; padding: 12px 18px; border-radius: 14px; text-decoration: none; }
+[dir="rtl"] { font-family: "SF Arabic Rounded", "SF Arabic", "Geeza Pro", system-ui, sans-serif; }
+hr { border: 0; border-top: 1px solid rgba(127,127,127,.25); margin: 36px 0; }
+footer { color: var(--doux); font-size: 14px; margin-top: 40px; }
+@media (prefers-color-scheme: dark) { header img.logo { filter: invert(1) hue-rotate(180deg); } }
